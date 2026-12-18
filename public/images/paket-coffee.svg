@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Placeholder visual Paket Kolaborasi Coffee Pairing">
+  <rect width="800" height="600" fill="#F5EFE6"/>
+  <!-- Box of 6 (left-center) -->
+  <rect x="76" y="130" width="380" height="340" rx="16" fill="#D7B996" stroke="#8B4A2B" stroke-width="4"/>
+  <rect x="96" y="150" width="340" height="300" rx="12" fill="#FAF7F2" stroke="#C5A682" stroke-width="2"/>
+  <!-- 6 mini bolen -->
+  <g stroke="#703A20" stroke-width="2.5">
+    <rect x="120" y="178" width="84" height="84" rx="10" fill="#E6A960"/>
+    <rect x="224" y="178" width="84" height="84" rx="10" fill="#E6A960"/>
+    <rect x="328" y="178" width="84" height="84" rx="10" fill="#E6A960"/>
+    <rect x="120" y="294" width="84" height="84" rx="10" fill="#E6A960"/>
+    <rect x="224" y="294" width="84" height="84" rx="10" fill="#E6A960"/>
+    <rect x="328" y="294" width="84" height="84" rx="10" fill="#E6A960"/>
+  </g>
+  <rect x="148" y="206" width="28" height="24" rx="4" fill="#442315"/>
+  <rect x="252" y="206" width="28" height="24" rx="4" fill="#F4C752"/>
+  <rect x="356" y="206" width="28" height="24" rx="4" fill="#442315"/>
+  <rect x="148" y="322" width="28" height="24" rx="4" fill="#F4C752"/>
+  <rect x="252" y="322" width="28" height="24" rx="4" fill="#442315"/>
+  <rect x="356" y="322" width="28" height="24" rx="4" fill="#F4C752"/>
+
+  <!-- Iced Coffee Cup (right) -->
+  <g>
+    <!-- Straw -->
+    <path d="M620 82L596 190" stroke="#231F1D" stroke-width="8" stroke-linecap="round"/>
+    <!-- Lid -->
+    <rect x="506" y="150" width="188" height="26" rx="8" fill="#FFFFFF" stroke="#231F1D" stroke-width="3"/>
+    <!-- Cup body -->
+    <path d="M518 176H682L660 470H540L518 176Z" fill="#FFFFFF" stroke="#231F1D" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Milk layer -->
+    <path d="M525 224H675L660 464H540L525 224Z" fill="#EBD7BF"/>
+    <!-- Espresso swirl -->
+    <path d="M525 224H675L669 294C626 312 574 278 531 298L525 224Z" fill="#6D3921"/>
+    <!-- Palm sugar base -->
+    <path d="M538 418C578 408 622 428 662 414L658 464H542L538 418Z" fill="#8B4A2B"/>
+    <!-- Ice cubes -->
+    <rect x="546" y="200" width="44" height="44" rx="8" fill="#FAF7F2" fill-opacity="0.65" stroke="#FAF7F2" stroke-width="2" transform="rotate(-10 568 222)"/>
+    <rect x="606" y="204" width="42" height="42" rx="8" fill="#FAF7F2" fill-opacity="0.65" stroke="#FAF7F2" stroke-width="2" transform="rotate(12 627 225)"/>
+  </g>
+</svg>

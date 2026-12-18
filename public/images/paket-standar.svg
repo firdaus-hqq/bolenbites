@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Placeholder visual Paket Standar Box isi 6 pcs">
+  <rect width="800" height="600" fill="#F5EFE6"/>
+  <!-- Outer kraft lock-system box -->
+  <rect x="130" y="96" width="540" height="408" rx="16" fill="#D7B996" stroke="#8B4A2B" stroke-width="4"/>
+  <!-- Lock tab notch top -->
+  <path d="M340 96L360 72H440L460 96" fill="#C7A57E" stroke="#8B4A2B" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Inner parchment tray -->
+  <rect x="158" y="124" width="484" height="352" rx="12" fill="#FAF7F2" stroke="#C5A682" stroke-width="2.5"/>
+
+  <!-- 6 pieces (3 x 2 grid) of 3x3 cm mini bolen -->
+  <!-- Row 1 -->
+  <g>
+    <rect x="192" y="156" width="116" height="116" rx="12" fill="#CE823A" stroke="#703A20" stroke-width="3"/>
+    <rect x="204" y="168" width="92" height="92" rx="8" fill="#E8AC65"/>
+    <path d="M214 190Q250 178 286 190M214 214Q250 202 286 214" stroke="#8B4A2B" stroke-width="3" stroke-linecap="round"/>
+    <rect x="233" y="200" width="34" height="28" rx="4" fill="#442315"/>
+
+    <rect x="342" y="156" width="116" height="116" rx="12" fill="#CE823A" stroke="#703A20" stroke-width="3"/>
+    <rect x="354" y="168" width="92" height="92" rx="8" fill="#E8AC65"/>
+    <path d="M364 190Q400 178 436 190" stroke="#8B4A2B" stroke-width="3" stroke-linecap="round"/>
+    <rect x="380" y="198" width="40" height="30" rx="5" fill="#F4C752"/>
+    <path d="M378 214H422" stroke="#442315" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="492" y="156" width="116" height="116" rx="12" fill="#CE823A" stroke="#703A20" stroke-width="3"/>
+    <rect x="504" y="168" width="92" height="92" rx="8" fill="#E8AC65"/>
+    <rect x="526" y="196" width="48" height="34" rx="5" fill="#F4C752"/>
+    <path d="M524 196L576 230" stroke="#9B5827" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Row 2 -->
+  <g>
+    <rect x="192" y="302" width="116" height="116" rx="12" fill="#CE823A" stroke="#703A20" stroke-width="3"/>
+    <rect x="204" y="314" width="92" height="92" rx="8" fill="#E8AC65"/>
+    <rect x="226" y="342" width="48" height="34" rx="5" fill="#F4C752"/>
+
+    <rect x="342" y="302" width="116" height="116" rx="12" fill="#CE823A" stroke="#703A20" stroke-width="3"/>
+    <rect x="354" y="314" width="92" height="92" rx="8" fill="#E8AC65"/>
+    <path d="M372 344L428 378M428 344L372 378" stroke="#442315" stroke-width="6" stroke-linecap="round"/>
+
+    <rect x="492" y="302" width="116" height="116" rx="12" fill="#CE823A" stroke="#703A20" stroke-width="3"/>
+    <rect x="504" y="314" width="92" height="92" rx="8" fill="#E8AC65"/>
+    <rect x="530" y="344" width="40" height="30" rx="4" fill="#442315"/>
+    <rect x="542" y="338" width="28" height="22" rx="4" fill="#F4C752"/>
+  </g>
+</svg>

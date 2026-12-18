@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 920" fill="none" role="img" aria-label="Placeholder editorial hero Bolen Mini-Bites">
+  <rect width="800" height="920" fill="#EAE0D2"/>
+  <rect x="36" y="36" width="728" height="848" rx="16" fill="#F6EFE5" stroke="#D8C9B6" stroke-width="2"/>
+  <!-- Editorial marble table lines -->
+  <path d="M36 220C210 190 420 260 764 205" stroke="#E4D6C3" stroke-width="2"/>
+  <path d="M36 520C260 555 510 475 764 535" stroke="#E4D6C3" stroke-width="2"/>
+
+  <!-- Top left kraft lock-box corner -->
+  <rect x="86" y="96" width="290" height="290" rx="14" fill="#D9BD9B" stroke="#8B4A2B" stroke-width="3"/>
+  <rect x="104" y="114" width="254" height="254" rx="10" fill="#FAF7F2" stroke="#C5A682" stroke-width="2"/>
+  <!-- Mini bolen grid inside open box -->
+  <g>
+    <rect x="122" y="132" width="96" height="96" rx="10" fill="#D68E45" stroke="#8B4A2B" stroke-width="2.5"/>
+    <rect x="132" y="142" width="76" height="76" rx="6" fill="#E6A960"/>
+    <path d="M138 158C158 150 182 150 202 158M138 178C158 170 182 170 202 178M138 198C158 190 182 190 202 198" stroke="#9B5827" stroke-width="3" stroke-linecap="round"/>
+    <rect x="156" y="166" width="28" height="24" rx="4" fill="#4A2718"/>
+
+    <rect x="244" y="132" width="96" height="96" rx="10" fill="#D68E45" stroke="#8B4A2B" stroke-width="2.5"/>
+    <rect x="254" y="142" width="76" height="76" rx="6" fill="#E6A960"/>
+    <path d="M260 158C280 150 304 150 324 158M260 178C280 170 304 170 324 178" stroke="#9B5827" stroke-width="3" stroke-linecap="round"/>
+    <rect x="275" y="162" width="34" height="26" rx="4" fill="#F4C752"/>
+
+    <rect x="122" y="254" width="96" height="96" rx="10" fill="#D68E45" stroke="#8B4A2B" stroke-width="2.5"/>
+    <rect x="132" y="264" width="76" height="76" rx="6" fill="#E6A960"/>
+    <rect x="154" y="286" width="32" height="26" rx="4" fill="#F4C752"/>
+    <path d="M150 296H190" stroke="#4A2718" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="244" y="254" width="96" height="96" rx="10" fill="#D68E45" stroke="#8B4A2B" stroke-width="2.5"/>
+    <rect x="254" y="264" width="76" height="76" rx="6" fill="#E6A960"/>
+    <path d="M266 286L318 318M318 286L266 318" stroke="#4A2718" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Centerpiece hero mini-bolen bites -->
+  <g>
+    <!-- Ceramic plate -->
+    <circle cx="525" cy="360" r="185" fill="#FFFFFF" stroke="#D8C9B6" stroke-width="3"/>
+    <circle cx="525" cy="360" r="150" fill="#FAF7F2" stroke="#EAE3D8" stroke-width="2"/>
+
+    <!-- Bite 1 -->
+    <rect x="420" y="255" width="96" height="96" rx="12" fill="#CE823A" stroke="#703A20" stroke-width="3"/>
+    <rect x="430" y="265" width="76" height="76" rx="8" fill="#E9AC63"/>
+    <path d="M438 282Q468 272 498 282M438 302Q468 292 498 302M438 322Q468 312 498 322" stroke="#8B4A2B" stroke-width="3" stroke-linecap="round"/>
+    <rect x="454" y="289" width="28" height="24" rx="4" fill="#442315"/>
+
+    <!-- Bite 2 -->
+    <rect x="536" y="265" width="96" height="96" rx="12" fill="#CE823A" stroke="#703A20" stroke-width="3"/>
+    <rect x="546" y="275" width="76" height="76" rx="8" fill="#E9AC63"/>
+    <rect x="564" y="294" width="40" height="30" rx="5" fill="#F4C752"/>
+    <path d="M562 308H606" stroke="#8B4A2B" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Bite 3 -->
+    <rect x="468" y="376" width="104" height="104" rx="12" fill="#C47731" stroke="#703A20" stroke-width="3"/>
+    <rect x="480" y="388" width="80" height="80" rx="8" fill="#EEB66E"/>
+    <path d="M492 414C508 402 532 402 548 414" stroke="#442315" stroke-width="6" stroke-linecap="round"/>
+    <rect x="502" y="422" width="36" height="24" rx="4" fill="#F4C752"/>
+  </g>
+
+  <!-- 3x3 cm architectural callout lines (editorial bakery spec visual) -->
+  <g stroke="#8B4A2B" stroke-width="2" opacity="0.75">
+    <line x1="122" y1="414" x2="218" y2="414"/>
+    <line x1="122" y1="406" x2="122" y2="422"/>
+    <line x1="218" y1="406" x2="218" y2="422"/>
+  </g>
+</svg>
